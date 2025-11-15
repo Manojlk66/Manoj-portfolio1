@@ -1,0 +1,499 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body{
+    background-color: #081b29;
+    height: 100vh;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 10px;
+    background-color: rgb(7, 7, 33);
+    padding: 10px;
+
+}
+a{
+    text-decoration: none;
+    color: darkgray;
+}
+nav >.two > ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    color: darkgray;
+    gap: 40px;
+    list-style: none;
+    font-size: 18px;
+    text-transform: capitalize;
+    border:2px solid gray;
+    border-radius: 20px;
+    width: 100%;
+    padding: 10px 50px;
+    background-color: transparent;
+    cursor: pointer;
+    height: 50px;
+    width: 750px;
+
+}
+.two > ul > li >a:hover{
+    border: none;
+    background-color: cyan;
+    padding: 5px;
+    border-radius: 50px;
+    color: black;
+
+}
+.two > ul> li a:focus{
+    border: none;
+    background-color: cyan;
+    padding: 5px;
+    border-radius: 50px;
+    color: black;
+}
+nav > .one > h1 {
+    font-size: 30px;
+    color: cyan;
+    padding: 10px;
+    text-shadow: 2px 2px 4px white;
+}
+.three > a{
+    width: 90px;
+    height: 30px;
+    border: 2px solid gray;
+    padding: 10px;
+    border-radius: 30px;
+}
+nav >.three > a:hover{
+    box-shadow: 2px 5px 8px cyan;
+    color: cyan;
+}
+header > #home{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 40px;
+    padding: 30px;
+    margin-top: 20px;
+}
+header > #home > .left{
+    width: 50%;
+}
+header > #home > .left >h3{
+    text-transform: capitalize;
+    font-size: 20px;
+    color: white;
+    margin-bottom: 10px;
+}
+#home > .left >h1{
+    text-transform: capitalize;
+    font-size: 50px;
+    letter-spacing: 3px;
+    color: white;
+    margin-bottom: 10px;
+}
+#home > .left > h1>span{
+    color: cyan;
+    margin-left: 25px;
+}
+#home > .left >h2{
+    text-transform: capitalize;
+    font-size: 20px;
+    letter-spacing: 3px;
+    color: white;
+    margin-bottom: 10px;
+}
+#home > .left > h2>span{
+    color: cyan;
+    margin-left: 25px;   
+}
+
+#home > .left > p{
+    color: gray;
+    font-size: 18px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+    word-spacing: 5px;
+}
+#home > .left > ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    list-style: none;
+    font-size: 30px;
+    color: white;
+    cursor: pointer;  
+}
+#home > .left > ul > .li:hover{
+    color: skyblue;
+    text-shadow: 2px 3px 6px gray;
+}
+#home > .left > ul > .ins:hover{
+    color: palevioletred;
+    text-shadow: 2px 3px 6px gray;
+}
+#home > .left > ul > .fb:hover{
+    color: blue;
+    text-shadow: 2px 3px 6px gray;
+}
+#home > .left > ul > .gh:hover{
+    color: white;
+    text-shadow: 2px 3px 6px gray;
+}
+.right > img{
+    height: 350px;
+    width: 280px;
+    filter: drop-shadow(3px 3px 4px cyan);
+    animation: up_down 2s ease-in infinite alternate;
+}
+@keyframes up_down{
+    from{
+        transform: translateY(-20px);
+    }
+    to{
+        transform: translateY(0px);
+    }
+}
+main > #about{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 100px;
+}
+
+main > h1{
+    margin-top: 40px;
+    margin-bottom: 40px;
+    font-size: 40px;
+    color: cyan;
+    text-align: center;
+    text-decoration: underline;
+    letter-spacing: 3px;
+    font-style: italic;
+}
+main > #about > .left > img{
+    height: 350px;
+    width: 280px;
+    border: none;
+    border-radius: 0px 20px;
+    box-shadow: 8px 8px 4px red,
+                -8px -8px 4px blue;
+    animation: movingBox 2s ease-in  infinite alternate;
+}
+main > #about > .right > p{
+    color: gray;
+    font-size: 20px;
+    letter-spacing: 2px;
+
+}
+@keyframes movingBox{
+    from{
+    }
+    to{
+    transform: translateX(50px);
+    }
+}
+section > h1{
+    font-size: 30px;
+    text-align: center;
+    text-transform: capitalize;
+    text-decoration: underline;
+    font-weight: bold;
+    color: cyan;
+    font-style: italic;
+    margin: 40px 0px;
+}
+section > #education > h1{
+    text-transform: capitalize;
+    margin-left:  30px;
+    color: white;
+    word-spacing: 5px;
+}
+section > #education > h1 > span{
+    color: cyan;
+    margin-left: 80%;
+}
+section > #education > h2{
+    text-transform: capitalize;
+    margin-left: 30px;
+    margin-bottom: 10px;
+    color: red;
+}
+section > #skill{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;list-style: none;
+}
+section > #skill > .up > ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;list-style: none;
+}
+section > #skill > .down > ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;list-style: none;
+}
+section > #skill > .up > ul > li{
+    width: 150px;
+    border: 2px solid blueviolet;
+    text-align: center;
+    padding: 30px;
+    color: cyan;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 20px 0px;
+    text-shadow: 2px 4px 6px blueviolet;
+    transition: all;
+    animation: up_down2 2s ease-in infinite alternate;
+    
+}
+section > #skill > .down > ul > li{
+    width: 150px;
+    border: 2px solid blueviolet;
+    text-align: center;
+    padding: 30px;
+    color: cyan;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 20px 0px;
+    text-shadow: 2px 4px 6px blueviolet;
+    transition: all;
+    animation: up_down2 2s ease-in infinite alternate;
+}
+section > #skill > .up > ul > li:hover{
+    box-shadow: 3px 6px 9px cyan;
+     
+}
+section > #skill > .down > ul > li:hover{
+    box-shadow: 3px 6px 9px cyan;
+
+}
+@keyframes up_down2{
+    from{
+        transform: translateY(-20px);
+    }
+    to{
+        transform: translateY(0px);
+        transform: rotate(10deg);
+    }
+}
+.projects-container {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 30px;
+    padding: 30px;
+    gap: 20px;
+    justify-content: center;
+}
+.project-card {
+    background: #1e1e1e;
+    padding: 40px;
+    width: 300px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+.project-card > h3{
+    font-size: 20px ;
+    font-weight: bold;
+    color: cyan;
+    text-transform: capitalize;
+}
+.project-card > p{
+    color: white;
+    margin-top: 20px;
+    text-indent: 25px;
+}
+.project-card:hover {
+    transform: translateY(-5px);
+    background: #272727;
+} 
+#contact{
+    width: 100%;
+}
+form{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+form > label{
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: white;
+}
+form >input{
+    width: 50%;
+    padding: 30px;
+    border-radius: 40px;
+    border: 2px solid gray;
+    background-color: transparent;
+    font-size: 20px;
+    color: cyan;
+    margin: 15px;
+    font-style: italic;
+}
+form >textarea{
+    width: 50%;
+    height: 350px;
+    padding: 30px;
+    border-radius: 40px;
+    border: 2px solid gray;
+    background-color: transparent;
+    font-size: 20px;
+    color: cyan;
+    margin: 15px;
+    font-style: italic;
+}
+form > button{
+    width: 50%;
+    background-color: cyan;
+    padding: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+    border: none;
+    border-radius: 30px;
+    margin-bottom: 20px;
+
+}
+form > button:hover{
+    box-shadow: 3px 3px 5px red,
+                -3px -3px 5px red;
+    text-shadow: 2px 2px 4px red;
+}
+form > button:active{
+    background-color: greenyellow;
+    color: black;
+    box-shadow: 3px 3px 5px red,
+                -3px -3px 5px red;
+    text-shadow: 2px 2px 4px red;
+
+}
+
+
+@media (max-width: 480px) {
+
+    nav{
+        flex-direction: column;
+        gap: 20px;
+    }
+    nav > .two > ul{
+        flex-direction: column;
+        width: 100%;
+        padding: 20px 0;
+    }
+
+    header > #home{
+        flex-direction: column;
+        text-align: center;
+    }
+    header > #home > .left{
+        width: 100%;
+    }
+    .right > img{
+        width: 200px;
+        height: 250px;
+    }
+
+    main > #about{
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    #skill > .up > ul,
+    #skill > .down > ul{
+        flex-direction: column;
+    }
+
+    .project-card{
+        width: 95%;
+    }
+
+    form > input,
+    form > textarea,
+    form > button{
+        width: 90%;
+    }
+}
+
+
+@media (max-width: 768px) {
+
+    nav{
+        flex-direction: column;
+        gap: 20px;
+    }
+    nav > .two > ul{
+        width: 100%;
+    }
+
+    header > #home{
+        flex-direction: column;
+        text-align: center;
+    }
+    header > #home > .left{
+        width: 90%;
+    }
+
+    main > #about{
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    #skill > .up > ul,
+    #skill > .down > ul{
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .project-card{
+        width: 85%;
+    }
+
+    form > input,
+    form > textarea,
+    form > button{
+        width: 80%;
+    }
+}
+@media (max-width: 1024px) {
+
+    nav > .two > ul{
+        width: 600px;
+    }
+
+    header > #home{
+        gap: 20px;
+    }
+    header > #home > .left{
+        width: 60%;
+    }
+
+    main > #about{
+        gap: 60px;
+    }
+
+    #skill > .up > ul,
+    #skill > .down > ul{
+        gap: 30px;
+    }
+
+    .project-card{
+        width: 280px;
+    }
+
+    form > input,
+    form > textarea,
+    form > button{
+        width: 70%;
+    }
+}
